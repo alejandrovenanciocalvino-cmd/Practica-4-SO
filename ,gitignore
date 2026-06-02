@@ -1,0 +1,46 @@
+# ── Imágenes generadas ────────────────────────────────────────────────────────
+tactile_images/
+capture_*.png
+
+# ── Datos táctiles ────────────────────────────────────────────────────────────
+tactile_captures_50.json
+
+# ── C++ / Visual Studio ───────────────────────────────────────────────────────
+*.exe
+*.obj
+*.pdb
+*.ilk
+*.idb
+*.suo
+*.user
+*.aps
+*.ncb
+*.sdf
+*.opensdf
+*.vcxproj.filters
+*.vcxproj.user
+Debug/
+Release/
+x64/
+x86/
+.vs/
+ipch/
+
+# ── Python ────────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.env
+venv/
+env/
+*.egg-info/
+
+# ── Flask ─────────────────────────────────────────────────────────────────────
+instance/
+.flask_session/
+
+# ── Sistema operativo ─────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
